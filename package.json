@@ -17,12 +17,12 @@
   },
   "dependencies": {
     "diff": "^9.0.0",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.84.0",
     "net-snmp": "^3.29.3",
     "ssh2": "^1.17.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.2",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.0",
     "@termix-ssh/plugin-sdk": "^2.12.0",
     "@testing-library/dom": "^10.4.2",
@@ -30,20 +30,20 @@
     "@types/better-sqlite3": "^9.6.0",
     "@types/express": "^5.0.6",
     "@types/net-snmp": "^3.23.0",
-    "@types/node": "^26.2.0",
-    "@types/react": "^19.2.18",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.4",
     "@types/ssh2": "^1.15.6",
     "better-sqlite3": "^13.1.1",
     "husky": "^9.1.7",
     "i18next": "^26.4.2",
     "jsdom": "^31.0.1",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "prettier": "3.10.1",
     "react-i18next": "^17.0.16",
     "sonner": "^2.0.8",
     "typescript": "~7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@termix-ssh/plugin-sdk": "^2.2.1",
