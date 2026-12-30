@@ -16,7 +16,7 @@
     "prepare": "husky || true"
   },
   "dependencies": {
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "lucide-react": "^1.96.0",
     "net-snmp": "^3.29.3",
     "ssh2": "^2.0.0"
